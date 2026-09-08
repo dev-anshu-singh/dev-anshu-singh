@@ -4,7 +4,7 @@
 
 **AI Engineer • Machine Learning • Agentic AI Builder**
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2500&pause=800&color=3FB950&center=true&vCenter=true&width=850&lines=AI+%2B+Software+Engineering;Building+LLM+Applications;Agentic+AI+%7C+RAG+%7C+FastAPI;Think+|+Build+|+Optimize;Coffee+%2B+Code+%2B+Debugging" alt="Typing SVG"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2500&pause=800&color=3FB950&center=true&vCenter=true&width=850&lines=Think+|+Build+|+Optimize;Artificial+Intelligence;Software+Development;Building+LLM+Applications;Agentic+AI+%7C+RAG+%7C+FastAPI;Coffee+%2B+Code+%2B+Debugging" alt="Typing SVG"/>
 
 </div>
 
